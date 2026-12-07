@@ -13,7 +13,12 @@ Este es mi portafolio, me llamo Mauro Guzmán y pueden explorar mas en los sigue
 ### Segundo Parcial 
 - [Sesión 5](segundo_parcial/s5.md)
 - [Sesión 6](segundo_parcial/s6.md)
+---
+### Tercer Parcial 
+- [Sesión 7](tercer_parcial/s7.md)
+- [Sesión 8](tercer_parcial/s8.md)
 
 ---
 ### Proyectos 
 - [Proyecto carro a control remoto](segundo_parcial/PC.md)
+- [Proyecto carro a control autonomo](tercer_parcial/PC2.md)
